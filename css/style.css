@@ -1,0 +1,17 @@
+/* Base */
+@import url("./base/base.css");
+@import url("./base/variables.css");
+
+/* Layout */
+@import url("./layout/header.css");
+@import url("./layout/footer.css");
+
+/* Screens */
+@import url("./screens/hero.css");
+@import url("./screens/categories.css");
+@import url("./screens/discount.css");
+@import url("./screens/cta.css");
+@import url("./screens/special-offer.css");
+@import url("./screens/value-proposition.css");
+@import url("./screens/reviews.css");
+@import url("./screens/grid.css");

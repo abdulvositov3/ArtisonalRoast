@@ -1,0 +1,78 @@
+#discount {
+    background-color: #FBFBFA;
+}
+
+.discount__content {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex-wrap: wrap;
+    padding: 64px 0;
+}
+
+.discount__subtitle {
+    color: #FF4B2B;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: 0.6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.discount__title {
+    color: #111827;
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 36px;
+    letter-spacing: -0.75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.discount__content__wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 56px;
+}
+
+.discount__content__card {
+    padding: 0 16px;
+}
+
+.discount__card__icon {
+    margin: 0 auto;
+    width: 80px;
+    height: 80px;
+    background-color: #FFEDD5B2;
+    border-radius: 50%;
+    border: 1px solid #FED7AA;
+}
+
+.discount__card__icon i {
+    font-size: 32px;
+    color: #FF4B2B;
+    padding: 24px;
+}
+
+.discount__card__title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #111827;
+    text-align: center;
+    margin: 20px auto 4px;
+}
+
+.discount__card__desc {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 19.5px;
+    color: #6B7280;
+    text-align: center;
+}

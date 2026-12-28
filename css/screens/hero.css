@@ -1,0 +1,148 @@
+ #hero {
+    background-color: var(--section-bg-color);
+ }
+
+ .hero__content {
+    padding: 145px 0px 64px 0px;
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .hero__info {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+ }
+
+ .hero__info__subtitle {
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 16px;
+    color: var(--secondary-color);
+    letter-spacing: 0.6;
+ }
+
+ .hero__info__title {
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 60px;
+    color: var(section-title-color);
+    letter-spacing: -1.5;
+    min-width: 300px;
+ }
+
+ .hero__info__title span {
+    color: var(--secondary-color);
+ }
+
+ .hero__info__desc {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    margin-top: 24px;
+    width: 480px;
+ }
+
+ .hero__info__form {
+    width: 512px;
+    background-color: #fff;
+    box-shadow: 2px 2px 10px 0 #00000044;
+    border-radius: 30px;
+    padding: 12px 12px 12px 44px;
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+ }
+
+ .hero__info__form input {
+    min-width: 300px;
+    padding: 9px;
+    border: none;
+    outline: none;
+ }
+
+ .hero__info__btn {
+    background-color: var(--secondary-color);
+    color: #fff;
+    border-radius: 9999px;
+    border: none;
+    padding: 12px 24px;
+ }
+
+ .hero__adv__icon {
+    background-color: #FFEDD5;
+    color: #FF4B2B;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .hero__adv__icon i {
+    font-size: 15px;
+    color: #FF4B2B
+ }
+
+ .cards {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+ }
+
+ .hero__adv__card {
+    padding: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+ }
+
+ .adv__card__title {
+    color: #111827;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16.5px;
+ }
+
+ .adv__card__desc {
+    color: #6B7280;
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 16.5px;
+ }
+
+ @media only screen and (max-width: 1024px) {
+    .hero__content {
+       flex-direction: column-reverse;
+       margin: 0 auto;
+    }
+
+    .hero__info {
+       align-items: center;
+       gap: 20px;
+    }
+
+    .hero__info__title {
+       font-size: 48px;
+       text-align: center;
+    }
+
+    .hero__info__desc {
+       text-align: center;
+    }
+ }
+
+ @media only screen and (max-width: 768px) {
+    .hero__info__form input {
+       min-width: 300px;
+    }
+
+    .hero__info__form {
+       min-width: 300px;
+    }
+
+    .hero__info__desc {
+       max-width: 300px;
+    }
+ }

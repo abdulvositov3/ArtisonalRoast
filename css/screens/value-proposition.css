@@ -1,0 +1,44 @@
+#value-proposition {
+    background-color: #FBFBFA;
+}
+
+.value-proposition__content {
+    padding: 24px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+.value__card {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.value__card__icon {
+    background-color: #FFEDD5;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    color: #FF4B2B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.value__card__title {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #111827;
+}
+
+.value__card__desc {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 16.5px;
+    color: #6B7280;
+}

@@ -1,0 +1,110 @@
+#cta {
+    background-color: #FBFBFA;
+}
+
+.cta__content {
+    padding: 64px 0;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.cta__info {
+    width: 592px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 26px;
+}
+
+.cta__info__img {
+    width: 172px;
+    height: 172px;
+    border-radius: 50%;
+}
+
+.cta__info__right {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cta__info__subtitle {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #FF4B2B;
+    letter-spacing: 0.6;
+}
+
+.cta__info__title {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 36px;
+    color: #111827;
+    letter-spacing: -0.75px;
+    width: 342px;
+}
+
+.cta__info__desc {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    width: 351px;
+}
+
+.cta__form form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.cta__input-field input,
+.cta__input-field select {
+    width: 280px;
+    border: 1px solid #E5E7EB;
+    padding: 13px 13px 13px 37px;
+    border-radius: 16px;
+}
+
+.cta__input-field {
+    position: relative;
+}
+
+.cta__input-field i {
+    position: absolute;
+    left: 13px;
+    top: 13px;
+}
+
+.cta__input__checkbox {
+    display: flex;   
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.cta__input__checkbox input {
+    width: 17px;
+    height: 17px;
+}
+
+.cta__input__checkbox label {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 16.5px;
+    color: #6B7280;
+    width: 397px;
+}
+
+.cta__input__btn {
+    width: 154px;
+    background-color: #FF4B2B;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+}
